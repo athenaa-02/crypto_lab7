@@ -1,0 +1,5 @@
+The obfuscation applied is automatic JavaScript obfuscation that combines two main techniques:
+
+String‑array encoding – every literal string (e.g., "log") is moved into a hidden array and retrieved at runtime through a lookup function. This prevents the actual strings from appearing directly in the source.
+Identifier renaming – all variable and function names are replaced with short, meaningless tokens (a0_0x565454, _0x52cbd9, etc.). By stripping semantic names, the code becomes unreadable to a human analyst.
+These techniques were chosen because they are easy to apply with tools like javascript‑obfuscator and they significantly raise the effort required to understand or reverse‑engineer the script while preserving its original functionality.
